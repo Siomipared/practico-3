@@ -1,0 +1,21 @@
+# Python bytecode and cache
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+
+# Archivos de configuración local y variables de entorno
+.env
+
+# Bases de datos locales SQLite
+*.sqlite3
+*.db
+
+# Archivos de datos pesados (como datasets en parquet)
+*.parquet

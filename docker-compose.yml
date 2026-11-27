@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    container_name: questions_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: admin123
+      POSTGRES_DB: questions_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - questions_data:/var/lib/postgresql/data
+
+volumes:
+  questions_data:

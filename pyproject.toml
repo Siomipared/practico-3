@@ -1,0 +1,33 @@
+[tool.poetry]
+name = "fastapi-questions"
+version = "0.1.0"
+description = "API de preguntas y respuestas construida con FastAPI, SQLAlchemy y un dataset de Hugging Face"
+authors = ["SiomiPared <siomipared@gmail.com>"]
+readme = "README.md"
+packages = [{ include = "app" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "*"
+uvicorn = { extras = ["standard"], version = "*" }
+sqlalchemy = "*"
+psycopg2-binary = "*"
+pandas = "*"
+pyarrow = "*"
+requests = "*"
+python-dotenv = "*"
+transformers = "^5.17.0"
+torch = "^2.14.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "*"
+httpx = "*"
+httpx2 = "^2.13.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+[tool.pytest.ini_options]
+filterwarnings = [
+    "ignore::DeprecationWarning:starlette.testclient",
+]
